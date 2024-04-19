@@ -6,7 +6,7 @@ The development of new medical equipment is crucial to the advancement of the he
 
 **Experience or Knowledge of FDA Regulations**
 
-You will only be allowed to sell your medical equipment if it does not comply with FDA regulations. A comprehensive understanding of FDA compliance, including the prerequisites for every categorization type, should be provided by your medical device design service. This is particularly true if neither your business nor you are familiar with FDA laws. If you produce a product that isn't FDA-compliant, it could be pretty expensive for your company. Knowing which class your medical equipment will fall under will assist you in choosing a designer; look for a [medical product development management](https://www.illustrativedesigns.com/) with experience in that specific classification.
+You will only be allowed to sell your medical equipment if it does not comply with FDA regulations. A comprehensive understanding of FDA compliance, including the prerequisites for every categorization type, should be provided by your medical device design service. This is particularly true if neither your business nor you are familiar with FDA laws. If you produce a product that isn't FDA-compliant, it could be pretty expensive for your company. Knowing which class your medical equipment will fall under will assist you in choosing a designer; look for a [**medical product development management**](https://www.illustrativedesigns.com/) with experience in that specific classification.
 
 **Effective Time Management**
 
