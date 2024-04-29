@@ -2,11 +2,11 @@ _**Summary: The advancement of the healthcare sector depends on the creation of 
 
 ![](https://customerurl.com/illustrativedesigns/wp-content/uploads/2023/07/Screen-Shot-2023-07-20-at-9.01.59-PM.png)
 
-The development of new medical equipment is crucial to the advancement of the healthcare industry. Nearly every facet of healthcare can benefit from innovative medical devices. Medical device design and function vary widely, but overall, the process is very well-organized. For this reason, it's imperative to collaborate with credible [**medical product development services**](https://www.illustrativedesigns.com/medical-device-solidworks-cad-3d-modeler/).
+The development of new medical equipment is crucial to the advancement of the healthcare industry. Nearly every facet of healthcare can benefit from innovative medical devices. Medical device design and function vary widely, but overall, the process is very well-organized. For this reason, it's imperative to collaborate with credible [**medical product development services**](https://illustrativedesigns.com/index.php/medical-device/).
 
 **Experience or Knowledge of FDA Regulations**
 
-You will only be allowed to sell your medical equipment if it does not comply with FDA regulations. A comprehensive understanding of FDA compliance, including the prerequisites for every categorization type, should be provided by your medical device design service. This is particularly true if neither your business nor you are familiar with FDA laws. If you produce a product that isn't FDA-compliant, it could be pretty expensive for your company. Knowing which class your medical equipment will fall under will assist you in choosing a designer; look for a [**medical product development management**](https://www.illustrativedesigns.com/) with experience in that specific classification.
+You will only be allowed to sell your medical equipment if it does not comply with FDA regulations. A comprehensive understanding of FDA compliance, including the prerequisites for every categorization type, should be provided by your medical device design service. This is particularly true if neither your business nor you are familiar with FDA laws. If you produce a product that isn't FDA-compliant, it could be pretty expensive for your company. Knowing which class your medical equipment will fall under will assist you in choosing a designer; look for a [**medical product development management**](https://illustrativedesigns.com/) with experience in that specific classification.
 
 **Effective Time Management**
 
