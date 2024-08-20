@@ -1,3 +1,3 @@
 Revolutionize healthcare with our comprehensive [**medical product development services**](https://illustrativedesigns.com/medical-device/). We blend cutting-edge technology with industry expertise to create innovative solutions. From concept to commercialization, Illustrate Designs is your partner in developing groundbreaking medical devices that enhance patient care and drive positive outcomes.
 
-[![](https://www.illustrativedesigns.com/wp-content/uploads/elementor/thumbs/17-D80_9039-pugqaw0il8m12u9bgwt181hpfer8hzx0m4dph2aizk.jpg)](https://illustrativedesigns.com/medical-device/)
+[![image](https://illustrativedesigns.com/wp-content/uploads/2024/04/8.png)](https://illustrativedesigns.com/medical-device/)
